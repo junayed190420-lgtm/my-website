@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Junayed Ahmed Walid</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+nav {
+    background: #0f172a;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+header {
+    background: linear-gradient(135deg,#1e40af,#0f172a);
+    color: white;
+    text-align: center;
+    padding: 50px 15px;
+}
+
+.profile {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin: 10px;
+}
+
+header p {
+    color: #bae6fd;
+}
+
+section {
+    background: white;
+    max-width: 800px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+h2 {
+    color: #1d4ed8;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+section p {
+    text-align: center;
+    line-height: 1.8;
+}
+
+.card {
+    background: #eff6ff;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width:600px) {
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    section {
+        margin: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About Me</a>
+<a href="#education">Education</a>
+<a href="#goal">My Goal</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<header id="home">
+
+<img
+src="data:image/jpeg;base64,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"
+alt="Junayed Ahmed Walid"
+class="profile">
+<h1>Junayed Ahmed Walid</h1>
+<p>Student | Future Teacher | Dreamer</p>
+
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+
+<p>
+Hello! My name is Junayed Ahmed Walid.
+I am a student of Class 11 at RAJCPSC.
+I am a passionate, hardworking and ambitious
+student. I love learning new things and
+improving my knowledge and skills.
+
+My dream is to become a good teacher
+in the future. I want to share my knowledge
+with others and help students build
+a bright future.
+
+Thank you for visiting my website!
+</p>
+</section>
+
+<section id="education">
+<h2>My Education</h2>
+
+<div class="card">
+<h3>Class</h3>
+<p>11</p>
+</div>
+
+<div class="card">
+<h3>Institution</h3>
+<p>RAJCPSC</p>
+</div>
+
+<div class="card">
+<h3>Interest</h3>
+<p>Learning New Things</p>
+</div>
+</section>
+
+<section id="goal">
+<h2>My Future Goal</h2>
+
+<div class="card">
+<h3>My Dream</h3>
+<p>To Become A Good Teacher</p>
+</div>
+
+<p>
+I want to educate people and make
+a positive difference in society.
+</p>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<p>Thank you for visiting my website!</p>
+</section>
+
+<footer>
+<p>© 2026 Junayed Ahmed Walid</p>
+<p>All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
